@@ -663,6 +663,13 @@
     ],
     "Thinking Machines": [
       {
+        "title": "Application Security Engineer",
+        "location": "San Francisco",
+        "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/7c8b01f8-8542-4cb4-9701-5578960cda3b",
+        "company": "Thinking Machines",
+        "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/7c8b01f8-8542-4cb4-9701-5578960cda3b"
+      },
+      {
         "title": "Brand Designer",
         "location": "New York",
         "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/9ab3e86f-b636-4a75-867c-4ffd04d7b87d",
@@ -859,6 +866,13 @@
         "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/f9c03f58-c968-492c-b40c-fbc46a38ce05"
       },
       {
+        "title": "Research, Model Behavior",
+        "location": "San Francisco",
+        "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/8d9a8793-f914-4327-9393-7851ec18cc66",
+        "company": "Thinking Machines",
+        "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/8d9a8793-f914-4327-9393-7851ec18cc66"
+      },
+      {
         "title": "Research, Post-Training Evals",
         "location": "San Francisco",
         "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/602f2a99-34eb-4fde-9eec-b4945ee4aab6",
@@ -1006,13 +1020,6 @@
         "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/cc4f4b4e-8671-4f7b-8d3d-a2514a43f5b2"
       },
       {
-        "title": "Software Engineer, Security",
-        "location": "San Francisco",
-        "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/7c8b01f8-8542-4cb4-9701-5578960cda3b",
-        "company": "Thinking Machines",
-        "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/7c8b01f8-8542-4cb4-9701-5578960cda3b"
-      },
-      {
         "title": "Software Engineer, Supercomputing",
         "location": "San Francisco",
         "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/0046b97e-6b8d-4dde-8d11-37aed910151a",
@@ -1070,6 +1077,6 @@
       }
     ]
   },
-  "last_updated": "2026-11-24T13:00:16.330087",
-  "total_jobs": 151
+  "last_updated": "2026-11-25T13:00:09.497623",
+  "total_jobs": 152
 }
