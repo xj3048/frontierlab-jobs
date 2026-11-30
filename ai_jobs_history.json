@@ -307,13 +307,6 @@
         "job_url": null
       },
       {
-        "title": "Senior Staff Research Scientist/Engineer, Consumer Agents Post Training, DeepMind",
-        "location": "Mountain View, CA, USA | Kirkland, WA, USA | San Francisco, CA, USA | New York, NY, USA",
-        "apply_link": "https://careers.google.com/jobs/results/119625608341660358-senior-staff-research-scientist-engineer-consumer-agents-post-training-deepmind",
-        "company": "DeepMind",
-        "job_url": null
-      },
-      {
         "title": "Research Scientist, Robotics RL, DeepMind",
         "location": "London, UK",
         "apply_link": "https://careers.google.com/jobs/results/90064879599133382-research-scientist-robotics-rl-deepmind",
@@ -433,13 +426,6 @@
         "job_url": null
       },
       {
-        "title": "Senior Research Engineer, Embodied Generalist Agent, Gaming, DeepMind",
-        "location": "Tokyo, Japan",
-        "apply_link": "https://careers.google.com/jobs/results/80298705936097990-senior-research-engineer-embodied-generalist-agent-gaming-deepmind",
-        "company": "DeepMind",
-        "job_url": null
-      },
-      {
         "title": "Gemini Vision Research Scientist, DeepMind",
         "location": "Mountain View, CA, USA | New York, NY, USA | Los Angeles, CA, USA",
         "apply_link": "https://careers.google.com/jobs/results/103995840904733382-gemini-vision-research-scientist-deepmind",
@@ -450,13 +436,6 @@
         "title": "Research Engineer, Model Lifecycle Engineering, Robotics, DeepMind",
         "location": "London, UK",
         "apply_link": "https://careers.google.com/jobs/results/103573589784961734-research-engineer-model-lifecycle-engineering-robotics-deepmind",
-        "company": "DeepMind",
-        "job_url": null
-      },
-      {
-        "title": "Research Scientist, Gemini Vision, DeepMind",
-        "location": "Mountain View, CA, USA | Zürich, Switzerland | Los Angeles, CA, USA | New York, NY, USA",
-        "apply_link": "https://careers.google.com/jobs/results/123047855462982342-research-scientist-gemini-vision-deepmind",
         "company": "DeepMind",
         "job_url": null
       },
@@ -1088,16 +1067,9 @@
         "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/fa72912b-78b7-40ae-8a54-c2a524675f2c",
         "company": "Thinking Machines",
         "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/fa72912b-78b7-40ae-8a54-c2a524675f2c"
-      },
-      {
-        "title": "Technical Sourcer",
-        "location": "San Francisco",
-        "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/0b0b63c8-79b6-4901-9861-4a7f98370d30",
-        "company": "Thinking Machines",
-        "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/0b0b63c8-79b6-4901-9861-4a7f98370d30"
       }
     ]
   },
-  "last_updated": "2026-11-29T13:00:15.001763",
-  "total_jobs": 155
+  "last_updated": "2026-11-30T13:00:14.760047",
+  "total_jobs": 151
 }
