@@ -328,13 +328,6 @@
         "job_url": null
       },
       {
-        "title": "Research Scientist, GenAI BigML, DeepMind",
-        "location": "New York, NY, USA | Mountain View, CA, USA",
-        "apply_link": "https://careers.google.com/jobs/results/109744201511379654-research-scientist-genai-bigml-deepmind",
-        "company": "DeepMind",
-        "job_url": null
-      },
-      {
         "title": "Staff Research Engineer, Applied AI, DeepMind",
         "location": "Singapore",
         "apply_link": "https://careers.google.com/jobs/results/110885490286043846-staff-research-engineer-applied-ai-deepmind",
@@ -662,13 +655,6 @@
         "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/2c38437e-cdab-422c-9491-faaa02a3718b"
       },
       {
-        "title": "People Operations",
-        "location": "San Francisco",
-        "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/9f346787-6193-4045-937f-4354d39c2a74",
-        "company": "Thinking Machines",
-        "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/9f346787-6193-4045-937f-4354d39c2a74"
-      },
-      {
         "title": "Policy Researcher",
         "location": "San Francisco",
         "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/2628909c-b655-4475-b0f5-fbadf7e9992f",
@@ -688,6 +674,13 @@
         "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/f1367c17-63b2-41db-9e71-b9d44df9c558",
         "company": "Thinking Machines",
         "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/f1367c17-63b2-41db-9e71-b9d44df9c558"
+      },
+      {
+        "title": "Recruiting Coordinator",
+        "location": "San Francisco",
+        "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/e20f69ca-fb50-4dff-9e7a-33344d110822",
+        "company": "Thinking Machines",
+        "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/e20f69ca-fb50-4dff-9e7a-33344d110822"
       },
       {
         "title": "Reliability Engineer, Supercomputing",
@@ -992,6 +985,6 @@
       }
     ]
   },
-  "last_updated": "2026-12-01T13:00:20.624584",
-  "total_jobs": 140
+  "last_updated": "2026-12-02T13:00:23.246359",
+  "total_jobs": 139
 }
