@@ -242,6 +242,13 @@
         "job_url": "https://jobs.ashbyhq.com/openai/cc434f5b-dc0b-42fd-97ec-e0171545c6e9"
       },
       {
+        "title": "Research Engineer / Research Scientist, Life Sciences",
+        "location": "San Francisco",
+        "apply_link": "https://jobs.ashbyhq.com/openai/445b8437-ce19-4344-8cd8-fafab39dda80",
+        "company": "OpenAI",
+        "job_url": "https://jobs.ashbyhq.com/openai/445b8437-ce19-4344-8cd8-fafab39dda80"
+      },
+      {
         "title": "Research Engineer/Research Scientist-Post Training",
         "location": "San Francisco",
         "apply_link": "https://jobs.ashbyhq.com/openai/4acc3515-887f-4bc9-8c2a-00f36ae480c3",
@@ -314,6 +321,13 @@
         "job_url": null
       },
       {
+        "title": "Staff Research Engineer, Expressive Motion and Believability, DeepMind",
+        "location": "San Francisco, CA, USA | Mountain View, CA, USA",
+        "apply_link": "https://careers.google.com/jobs/results/114343902105739974-staff-research-engineer-expressive-motion-and-believability-deepmind",
+        "company": "DeepMind",
+        "job_url": null
+      },
+      {
         "title": "Research Scientist, Mechanistic Interpretability, DeepMind",
         "location": "London, UK",
         "apply_link": "https://careers.google.com/jobs/results/91184735144813254-research-scientist-mechanistic-interpretability-deepmind",
@@ -345,13 +359,6 @@
         "title": "Research Scientist, SAMBA, DeepMind",
         "location": "New York, NY, USA",
         "apply_link": "https://careers.google.com/jobs/results/137845506809176774-research-scientist-samba-deepmind",
-        "company": "DeepMind",
-        "job_url": null
-      },
-      {
-        "title": "Research Scientist, GenAI, DeepMind",
-        "location": "Mountain View, CA, USA",
-        "apply_link": "https://careers.google.com/jobs/results/83823330850677446-research-scientist-genai-deepmind",
         "company": "DeepMind",
         "job_url": null
       },
@@ -391,13 +398,6 @@
         "job_url": null
       },
       {
-        "title": "Staff Research Engineer, Expressive Motion and Believability, DeepMind",
-        "location": "San Francisco, CA, USA | Mountain View, CA, USA",
-        "apply_link": "https://careers.google.com/jobs/results/139378848788554438-staff-research-engineer-expressive-motion-and-believability-deepmind",
-        "company": "DeepMind",
-        "job_url": null
-      },
-      {
         "title": "Research Engineer, Polaris, DeepMind",
         "location": "Mountain View, CA, USA",
         "apply_link": "https://careers.google.com/jobs/results/114077679900074694-research-engineer-polaris-deepmind",
@@ -422,6 +422,13 @@
         "title": "Gemini Vision Research Scientist, DeepMind",
         "location": "Mountain View, CA, USA | New York, NY, USA | Los Angeles, CA, USA",
         "apply_link": "https://careers.google.com/jobs/results/103995840904733382-gemini-vision-research-scientist-deepmind",
+        "company": "DeepMind",
+        "job_url": null
+      },
+      {
+        "title": "Research Scientist, Gemini Horizon, DeepMind",
+        "location": "Mountain View, CA, USA",
+        "apply_link": "https://careers.google.com/jobs/results/88918108030280390-research-scientist-gemini-horizon-deepmind",
         "company": "DeepMind",
         "job_url": null
       },
@@ -916,9 +923,9 @@
       {
         "title": "Software Engineer, Safety Platform",
         "location": "San Francisco",
-        "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/fdb92624-9df4-4a0f-bc23-bfb60b69d7cb",
+        "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/76b65cbd-7c47-4c59-bb7a-0763b1138131",
         "company": "Thinking Machines",
-        "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/fdb92624-9df4-4a0f-bc23-bfb60b69d7cb"
+        "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/76b65cbd-7c47-4c59-bb7a-0763b1138131"
       },
       {
         "title": "Software Engineer, Sandboxing",
@@ -985,6 +992,6 @@
       }
     ]
   },
-  "last_updated": "2026-12-02T13:00:23.246359",
-  "total_jobs": 139
+  "last_updated": "2026-12-03T13:00:31.719222",
+  "total_jobs": 140
 }
