@@ -16,6 +16,13 @@
         "job_url": null
       },
       {
+        "title": "Research Engineer / Research Scientist, Finetuning",
+        "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+        "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5489567008",
+        "company": "Anthropic",
+        "job_url": null
+      },
+      {
         "title": "Research Engineer / Research Scientist, RL Frontiers",
         "location": "San Francisco, CA | New York City, NY | Seattle, WA",
         "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5438044008",
@@ -47,13 +54,6 @@
         "title": "Research Engineer, Discovery",
         "location": "San Francisco, CA",
         "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/4669581008",
-        "company": "Anthropic",
-        "job_url": null
-      },
-      {
-        "title": "Research Engineer, Finetuning",
-        "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-        "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5489567008",
         "company": "Anthropic",
         "job_url": null
       },
@@ -317,6 +317,13 @@
         "title": "Research Scientist, Robotics RL, DeepMind",
         "location": "London, UK",
         "apply_link": "https://careers.google.com/jobs/results/90064879599133382-research-scientist-robotics-rl-deepmind",
+        "company": "DeepMind",
+        "job_url": null
+      },
+      {
+        "title": "Senior Staff Research Scientist, GenAI, MultiModal, DeepMind",
+        "location": "Mountain View, CA, USA",
+        "apply_link": "https://careers.google.com/jobs/results/135707687911334598-senior-staff-research-scientist-genai-multimodal-deepmind",
         "company": "DeepMind",
         "job_url": null
       },
@@ -585,13 +592,6 @@
         "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/7c8b01f8-8542-4cb4-9701-5578960cda3b"
       },
       {
-        "title": "Business Recruiter",
-        "location": "San Francisco",
-        "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/b47907dc-a08e-4a58-9b46-5d86417cfa57",
-        "company": "Thinking Machines",
-        "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/b47907dc-a08e-4a58-9b46-5d86417cfa57"
-      },
-      {
         "title": "Data Partnerships",
         "location": "San Francisco",
         "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/28e2d71f-dabd-4745-9903-9b363979f0aa",
@@ -618,13 +618,6 @@
         "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/162cac0f-7861-413f-8ffb-2df1823be067",
         "company": "Thinking Machines",
         "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/162cac0f-7861-413f-8ffb-2df1823be067"
-      },
-      {
-        "title": "GTM Recruiter",
-        "location": "San Francisco",
-        "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/c190a799-fa73-4f38-b44a-85871968c094",
-        "company": "Thinking Machines",
-        "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/c190a799-fa73-4f38-b44a-85871968c094"
       },
       {
         "title": "Head of Revenue Operations",
@@ -681,6 +674,13 @@
         "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/f1367c17-63b2-41db-9e71-b9d44df9c558",
         "company": "Thinking Machines",
         "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/f1367c17-63b2-41db-9e71-b9d44df9c558"
+      },
+      {
+        "title": "Product & Research Counsel",
+        "location": "San Francisco",
+        "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/65ee79a4-1657-4c10-a0f0-d8c3d5be3ede",
+        "company": "Thinking Machines",
+        "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/65ee79a4-1657-4c10-a0f0-d8c3d5be3ede"
       },
       {
         "title": "Recruiting Coordinator",
@@ -992,6 +992,6 @@
       }
     ]
   },
-  "last_updated": "2026-12-03T13:00:31.719222",
+  "last_updated": "2026-12-04T13:00:23.687396",
   "total_jobs": 140
 }
