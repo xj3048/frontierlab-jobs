@@ -676,6 +676,13 @@
         "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/f1367c17-63b2-41db-9e71-b9d44df9c558"
       },
       {
+        "title": "Product Recruiter",
+        "location": "San Francisco",
+        "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/3f5c05df-7dfb-4e29-b337-7e4aa59c4431",
+        "company": "Thinking Machines",
+        "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/3f5c05df-7dfb-4e29-b337-7e4aa59c4431"
+      },
+      {
         "title": "Product & Research Counsel",
         "location": "San Francisco",
         "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/65ee79a4-1657-4c10-a0f0-d8c3d5be3ede",
@@ -992,6 +999,6 @@
       }
     ]
   },
-  "last_updated": "2026-12-04T13:00:23.687396",
-  "total_jobs": 140
+  "last_updated": "2026-12-05T13:00:17.707600",
+  "total_jobs": 141
 }
