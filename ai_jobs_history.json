@@ -440,6 +440,13 @@
         "job_url": null
       },
       {
+        "title": "Senior Staff Research Scientist/Engineer, Consumer Agents Post Training, DeepMind",
+        "location": "Mountain View, CA, USA | Kirkland, WA, USA | New York, NY, USA | San Francisco, CA, USA",
+        "apply_link": "https://careers.google.com/jobs/results/89050315713585862-senior-staff-research-scientist-engineer-consumer-agents-post-training-deepmind",
+        "company": "DeepMind",
+        "job_url": null
+      },
+      {
         "title": "Frontier AI Research Scientist, DeepMind",
         "location": "Mountain View, CA, USA",
         "apply_link": "https://careers.google.com/jobs/results/95821221060321990-frontier-ai-research-scientist-deepmind",
@@ -999,6 +1006,6 @@
       }
     ]
   },
-  "last_updated": "2026-12-07T13:00:20.930608",
-  "total_jobs": 141
+  "last_updated": "2026-12-08T13:00:23.822889",
+  "total_jobs": 142
 }
