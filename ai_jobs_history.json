@@ -30,6 +30,13 @@
         "job_url": null
       },
       {
+        "title": "Research Engineer / Scientist,  Pretraining Alignment",
+        "location": "New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA",
+        "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5506000008",
+        "company": "Anthropic",
+        "job_url": null
+      },
+      {
         "title": "Research Engineer / Scientist, Alignment",
         "location": "San Francisco, CA",
         "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/4631822008",
@@ -37,7 +44,7 @@
         "job_url": null
       },
       {
-        "title": "Research Engineer / Scientist, Pre-training",
+        "title": "Research Engineer / Scientist, Pretraining",
         "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",
         "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5468947008",
         "company": "Anthropic",
@@ -1006,6 +1013,6 @@
       }
     ]
   },
-  "last_updated": "2026-12-08T13:00:23.822889",
-  "total_jobs": 142
+  "last_updated": "2026-12-09T13:00:20.399891",
+  "total_jobs": 143
 }
