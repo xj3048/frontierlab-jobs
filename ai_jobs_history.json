@@ -270,6 +270,13 @@
         "job_url": "https://jobs.ashbyhq.com/openai/ce15d226-65db-43f1-98ec-078e96a3a281"
       },
       {
+        "title": "Research Engineer/Research Scientist-Post Training, Consumer Agents",
+        "location": "San Francisco",
+        "apply_link": "https://jobs.ashbyhq.com/openai/c33a5bc3-208f-4691-9c6d-8c672ea82fc8",
+        "company": "OpenAI",
+        "job_url": "https://jobs.ashbyhq.com/openai/c33a5bc3-208f-4691-9c6d-8c672ea82fc8"
+      },
+      {
         "title": "Research Engineer / Research Scientist - Post Training, Memory",
         "location": "San Francisco",
         "apply_link": "https://jobs.ashbyhq.com/openai/ecfe655c-1369-4bcd-aae0-4a3b75fdf61b",
@@ -313,6 +320,13 @@
       }
     ],
     "DeepMind": [
+      {
+        "title": "Research Scientist, Autonomous Agents, DeepMind",
+        "location": "London, UK",
+        "apply_link": "https://careers.google.com/jobs/results/85623069250331334-research-scientist-autonomous-agents-deepmind",
+        "company": "DeepMind",
+        "job_url": null
+      },
       {
         "title": "Research Scientist, Robotics, DeepMind",
         "location": "Cambridge, MA, USA",
@@ -436,6 +450,20 @@
         "title": "Gemini Vision Research Scientist, DeepMind",
         "location": "Mountain View, CA, USA | New York, NY, USA | Los Angeles, CA, USA",
         "apply_link": "https://careers.google.com/jobs/results/103995840904733382-gemini-vision-research-scientist-deepmind",
+        "company": "DeepMind",
+        "job_url": null
+      },
+      {
+        "title": "Research Scientist, Harmful Manipulation, DeepMind",
+        "location": "New York, NY, USA | London, UK | Mountain View, CA, USA",
+        "apply_link": "https://careers.google.com/jobs/results/107723252968628934-research-scientist-harmful-manipulation-deepmind",
+        "company": "DeepMind",
+        "job_url": null
+      },
+      {
+        "title": "Post-training Agentic Research Scientist, DeepMind",
+        "location": "Mountain View, CA, USA | New York, NY, USA",
+        "apply_link": "https://careers.google.com/jobs/results/86035111232840390-post-training-agentic-research-scientist-deepmind",
         "company": "DeepMind",
         "job_url": null
       },
@@ -1013,6 +1041,6 @@
       }
     ]
   },
-  "last_updated": "2026-12-09T13:00:20.399891",
-  "total_jobs": 143
+  "last_updated": "2026-12-10T13:00:21.424450",
+  "total_jobs": 147
 }
