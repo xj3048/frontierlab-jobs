@@ -447,6 +447,13 @@
         "job_url": null
       },
       {
+        "title": "Staff Research Scientist, Gemini Multilinguality, DeepMind",
+        "location": "Mountain View, CA, USA | San Diego, CA, USA",
+        "apply_link": "https://careers.google.com/jobs/results/131962862976279238-staff-research-scientist-gemini-multilinguality-deepmind",
+        "company": "DeepMind",
+        "job_url": null
+      },
+      {
         "title": "Gemini Vision Research Scientist, DeepMind",
         "location": "Mountain View, CA, USA | New York, NY, USA | Los Angeles, CA, USA",
         "apply_link": "https://careers.google.com/jobs/results/103995840904733382-gemini-vision-research-scientist-deepmind",
@@ -485,6 +492,13 @@
         "title": "Frontier AI Research Scientist, DeepMind",
         "location": "Mountain View, CA, USA",
         "apply_link": "https://careers.google.com/jobs/results/95821221060321990-frontier-ai-research-scientist-deepmind",
+        "company": "DeepMind",
+        "job_url": null
+      },
+      {
+        "title": "Senior Staff Research Scientist, DeepMind",
+        "location": "Mountain View, CA, USA",
+        "apply_link": "https://careers.google.com/jobs/results/113586450263352006-senior-staff-research-scientist-deepmind",
         "company": "DeepMind",
         "job_url": null
       }
@@ -1041,6 +1055,6 @@
       }
     ]
   },
-  "last_updated": "2026-12-10T13:00:21.424450",
-  "total_jobs": 147
+  "last_updated": "2026-12-11T13:00:09.856395",
+  "total_jobs": 149
 }
