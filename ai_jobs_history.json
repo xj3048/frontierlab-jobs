@@ -391,6 +391,13 @@
         "job_url": null
       },
       {
+        "title": "Research Scientist, DeepMind (Fixed-Term Contract)",
+        "location": "London, UK | New York, NY, USA",
+        "apply_link": "https://careers.google.com/jobs/results/111216796547064518-research-scientist-deepmind-fixed-term-contract",
+        "company": "DeepMind",
+        "job_url": null
+      },
+      {
         "title": "Senior Research Engineer, Multimodal Reasoning and Media Forensics, DeepMind",
         "location": "Mountain View, CA, USA | San Francisco, CA, USA",
         "apply_link": "https://careers.google.com/jobs/results/128352815188714182-senior-research-engineer-multimodal-reasoning-and-media-forensics-deepmind",
@@ -640,13 +647,6 @@
       }
     ],
     "Thinking Machines": [
-      {
-        "title": "Application Security Engineer",
-        "location": "San Francisco",
-        "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/7c8b01f8-8542-4cb4-9701-5578960cda3b",
-        "company": "Thinking Machines",
-        "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/7c8b01f8-8542-4cb4-9701-5578960cda3b"
-      },
       {
         "title": "Data Partnerships",
         "location": "San Francisco",
@@ -998,6 +998,13 @@
         "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/cc4f4b4e-8671-4f7b-8d3d-a2514a43f5b2"
       },
       {
+        "title": "Software Engineer, Security",
+        "location": "San Francisco",
+        "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/7c8b01f8-8542-4cb4-9701-5578960cda3b",
+        "company": "Thinking Machines",
+        "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/7c8b01f8-8542-4cb4-9701-5578960cda3b"
+      },
+      {
         "title": "Software Engineer, Supercomputing",
         "location": "San Francisco",
         "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/0046b97e-6b8d-4dde-8d11-37aed910151a",
@@ -1055,6 +1062,6 @@
       }
     ]
   },
-  "last_updated": "2026-12-11T13:00:09.856395",
-  "total_jobs": 149
+  "last_updated": "2026-12-12T13:00:15.094662",
+  "total_jobs": 150
 }
