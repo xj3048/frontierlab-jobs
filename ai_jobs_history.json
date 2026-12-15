@@ -321,6 +321,13 @@
     ],
     "DeepMind": [
       {
+        "title": "Research Engineer, Polaris, DeepMind",
+        "location": "Mountain View, CA, USA",
+        "apply_link": "https://careers.google.com/jobs/results/93417524359504582-research-engineer-polaris-deepmind",
+        "company": "DeepMind",
+        "job_url": null
+      },
+      {
         "title": "Research Scientist, Autonomous Agents, DeepMind",
         "location": "London, UK",
         "apply_link": "https://careers.google.com/jobs/results/85623069250331334-research-scientist-autonomous-agents-deepmind",
@@ -352,13 +359,6 @@
         "title": "Staff Research Engineer, Expressive Motion and Believability, DeepMind",
         "location": "San Francisco, CA, USA",
         "apply_link": "https://careers.google.com/jobs/results/114343902105739974-staff-research-engineer-expressive-motion-and-believability-deepmind",
-        "company": "DeepMind",
-        "job_url": null
-      },
-      {
-        "title": "Research Scientist, Mechanistic Interpretability, DeepMind",
-        "location": "London, UK",
-        "apply_link": "https://careers.google.com/jobs/results/91184735144813254-research-scientist-mechanistic-interpretability-deepmind",
         "company": "DeepMind",
         "job_url": null
       },
@@ -433,6 +433,13 @@
         "job_url": null
       },
       {
+        "title": "Senior Research Scientist, DeepMind",
+        "location": "Mountain View, CA, USA | Kirkland, WA, USA",
+        "apply_link": "https://careers.google.com/jobs/results/133253380389642950-senior-research-scientist-deepmind",
+        "company": "DeepMind",
+        "job_url": null
+      },
+      {
         "title": "Research Engineer, Media Forensics and Information Quality, DeepMind",
         "location": "San Francisco, CA, USA | Mountain View, CA, USA",
         "apply_link": "https://careers.google.com/jobs/results/107901430760645318-research-engineer-media-forensics-and-information-quality-deepmind",
@@ -440,23 +447,9 @@
         "job_url": null
       },
       {
-        "title": "Research Engineer, Polaris, DeepMind",
-        "location": "Mountain View, CA, USA",
-        "apply_link": "https://careers.google.com/jobs/results/114077679900074694-research-engineer-polaris-deepmind",
-        "company": "DeepMind",
-        "job_url": null
-      },
-      {
         "title": "Member of Technical Staff, AI Studio, DeepMind",
         "location": "New York, NY, USA | France",
         "apply_link": "https://careers.google.com/jobs/results/76410318229512902-member-of-technical-staff-ai-studio-deepmind",
-        "company": "DeepMind",
-        "job_url": null
-      },
-      {
-        "title": "Research Scientist, Gemini Commercial Intelligence, DeepMind",
-        "location": "Mountain View, CA, USA",
-        "apply_link": "https://careers.google.com/jobs/results/72530409325241030-research-scientist-gemini-commercial-intelligence-deepmind",
         "company": "DeepMind",
         "job_url": null
       },
@@ -744,13 +737,6 @@
         "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/f1367c17-63b2-41db-9e71-b9d44df9c558",
         "company": "Thinking Machines",
         "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/f1367c17-63b2-41db-9e71-b9d44df9c558"
-      },
-      {
-        "title": "Product Recruiter",
-        "location": "San Francisco",
-        "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/3f5c05df-7dfb-4e29-b337-7e4aa59c4431",
-        "company": "Thinking Machines",
-        "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/3f5c05df-7dfb-4e29-b337-7e4aa59c4431"
       },
       {
         "title": "Product & Research Counsel",
@@ -1066,16 +1052,9 @@
         "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/8db05c24-7751-4923-a6d7-05bbfcebf069",
         "company": "Thinking Machines",
         "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/8db05c24-7751-4923-a6d7-05bbfcebf069"
-      },
-      {
-        "title": "Technical Recruiter: Security",
-        "location": "San Francisco",
-        "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/fa72912b-78b7-40ae-8a54-c2a524675f2c",
-        "company": "Thinking Machines",
-        "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/fa72912b-78b7-40ae-8a54-c2a524675f2c"
       }
     ]
   },
-  "last_updated": "2026-12-14T13:00:19.619517",
-  "total_jobs": 152
+  "last_updated": "2026-12-15T13:00:19.195706",
+  "total_jobs": 149
 }
