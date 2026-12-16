@@ -321,9 +321,23 @@
     ],
     "DeepMind": [
       {
+        "title": "Senior Research Scientist, Embodied Generalist Agent, Gaming, DeepMind",
+        "location": "Tokyo, Japan",
+        "apply_link": "https://careers.google.com/jobs/results/90400477337789126-senior-research-scientist-embodied-generalist-agent-gaming-deepmind",
+        "company": "DeepMind",
+        "job_url": null
+      },
+      {
         "title": "Research Engineer, Polaris, DeepMind",
         "location": "Mountain View, CA, USA",
         "apply_link": "https://careers.google.com/jobs/results/93417524359504582-research-engineer-polaris-deepmind",
+        "company": "DeepMind",
+        "job_url": null
+      },
+      {
+        "title": "Senior Research Engineer, DeepMind",
+        "location": "Mountain View, CA, USA | New York, NY, USA | San Francisco, CA, USA",
+        "apply_link": "https://careers.google.com/jobs/results/73798401514185414-senior-research-engineer-deepmind",
         "company": "DeepMind",
         "job_url": null
       },
@@ -363,6 +377,13 @@
         "job_url": null
       },
       {
+        "title": "Senior Research Scientist, DeepMind",
+        "location": "New York, NY, USA | Mountain View, CA, USA",
+        "apply_link": "https://careers.google.com/jobs/results/80511469757571782-senior-research-scientist-deepmind",
+        "company": "DeepMind",
+        "job_url": null
+      },
+      {
         "title": "Staff Research Engineer, GenAI Reinforcement Learning, DeepMind",
         "location": "Mountain View, CA, USA",
         "apply_link": "https://careers.google.com/jobs/results/114314436751041222-staff-research-engineer-genai-reinforcement-learning-deepmind",
@@ -377,16 +398,16 @@
         "job_url": null
       },
       {
-        "title": "Research Engineer, Benchmarking, Robotics, DeepMind",
-        "location": "Mountain View, CA, USA",
-        "apply_link": "https://careers.google.com/jobs/results/79472586961887942-research-engineer-benchmarking-robotics-deepmind",
+        "title": "Research Scientist, SAMBA, DeepMind",
+        "location": "New York, NY, USA | Mountain View, CA, USA",
+        "apply_link": "https://careers.google.com/jobs/results/137845506809176774-research-scientist-samba-deepmind",
         "company": "DeepMind",
         "job_url": null
       },
       {
-        "title": "Research Scientist, SAMBA, DeepMind",
-        "location": "New York, NY, USA",
-        "apply_link": "https://careers.google.com/jobs/results/137845506809176774-research-scientist-samba-deepmind",
+        "title": "Research Engineer, Benchmarking, Robotics, DeepMind",
+        "location": "Mountain View, CA, USA",
+        "apply_link": "https://careers.google.com/jobs/results/79472586961887942-research-engineer-benchmarking-robotics-deepmind",
         "company": "DeepMind",
         "job_url": null
       },
@@ -447,6 +468,20 @@
         "job_url": null
       },
       {
+        "title": "Research Scientist, AI Alignment, DeepMind",
+        "location": "London, UK",
+        "apply_link": "https://careers.google.com/jobs/results/77598313699779270-research-scientist-ai-alignment-deepmind",
+        "company": "DeepMind",
+        "job_url": null
+      },
+      {
+        "title": "Research Scientist, DeepMind",
+        "location": "London, UK",
+        "apply_link": "https://careers.google.com/jobs/results/137166267394990790-research-scientist-deepmind",
+        "company": "DeepMind",
+        "job_url": null
+      },
+      {
         "title": "Member of Technical Staff, AI Studio, DeepMind",
         "location": "New York, NY, USA | France",
         "apply_link": "https://careers.google.com/jobs/results/76410318229512902-member-of-technical-staff-ai-studio-deepmind",
@@ -454,9 +489,30 @@
         "job_url": null
       },
       {
+        "title": "Senior Research Engineer, Embodied Generalist Agent, Gaming, DeepMind",
+        "location": "Tokyo, Japan",
+        "apply_link": "https://careers.google.com/jobs/results/114669447741874886-senior-research-engineer-embodied-generalist-agent-gaming-deepmind",
+        "company": "DeepMind",
+        "job_url": null
+      },
+      {
+        "title": "Research Scientist, Multilingual, Multicultural and Multimodal LLM, DeepMind",
+        "location": "Tokyo, Japan",
+        "apply_link": "https://careers.google.com/jobs/results/77707715106742982-research-scientist-multilingual-multicultural-and-multimodal-llm-deepmind",
+        "company": "DeepMind",
+        "job_url": null
+      },
+      {
         "title": "Staff Research Scientist, Gemini Multilinguality, DeepMind",
         "location": "Mountain View, CA, USA | San Diego, CA, USA",
         "apply_link": "https://careers.google.com/jobs/results/131962862976279238-staff-research-scientist-gemini-multilinguality-deepmind",
+        "company": "DeepMind",
+        "job_url": null
+      },
+      {
+        "title": "Research Scientist, DeepMind",
+        "location": "New York, NY, USA",
+        "apply_link": "https://careers.google.com/jobs/results/143269394447770310-research-scientist-deepmind",
         "company": "DeepMind",
         "job_url": null
       },
@@ -499,13 +555,6 @@
         "title": "Frontier AI Research Scientist, DeepMind",
         "location": "Mountain View, CA, USA",
         "apply_link": "https://careers.google.com/jobs/results/95821221060321990-frontier-ai-research-scientist-deepmind",
-        "company": "DeepMind",
-        "job_url": null
-      },
-      {
-        "title": "Senior Staff Research Scientist, DeepMind",
-        "location": "Mountain View, CA, USA",
-        "apply_link": "https://careers.google.com/jobs/results/113586450263352006-senior-staff-research-scientist-deepmind",
         "company": "DeepMind",
         "job_url": null
       }
@@ -1055,6 +1104,6 @@
       }
     ]
   },
-  "last_updated": "2026-12-15T13:00:19.195706",
-  "total_jobs": 149
+  "last_updated": "2026-12-16T13:00:20.478932",
+  "total_jobs": 156
 }
