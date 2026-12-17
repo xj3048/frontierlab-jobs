@@ -163,6 +163,13 @@
         "job_url": null
       },
       {
+        "title": "Research Scientist, Life Sciences (Infectious Disease)",
+        "location": "San Francisco, CA | New York City, NY",
+        "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5512426008",
+        "company": "Anthropic",
+        "job_url": null
+      },
+      {
         "title": "Research Scientist, Life Sciences (Large Molecules, Process Development)",
         "location": "San Francisco, CA",
         "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5467099008",
@@ -187,13 +194,6 @@
         "title": "Applied AI, Research Engineer",
         "location": "San Francisco, CA | New York City, NY",
         "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5390811008",
-        "company": "Anthropic",
-        "job_url": null
-      },
-      {
-        "title": "Research Engineer, AI Monitoring",
-        "location": "London, UK",
-        "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5477416008",
         "company": "Anthropic",
         "job_url": null
       }
@@ -475,13 +475,6 @@
         "job_url": null
       },
       {
-        "title": "Research Scientist, DeepMind",
-        "location": "London, UK",
-        "apply_link": "https://careers.google.com/jobs/results/137166267394990790-research-scientist-deepmind",
-        "company": "DeepMind",
-        "job_url": null
-      },
-      {
         "title": "Member of Technical Staff, AI Studio, DeepMind",
         "location": "New York, NY, USA | France",
         "apply_link": "https://careers.google.com/jobs/results/76410318229512902-member-of-technical-staff-ai-studio-deepmind",
@@ -506,13 +499,6 @@
         "title": "Staff Research Scientist, Gemini Multilinguality, DeepMind",
         "location": "Mountain View, CA, USA | San Diego, CA, USA",
         "apply_link": "https://careers.google.com/jobs/results/131962862976279238-staff-research-scientist-gemini-multilinguality-deepmind",
-        "company": "DeepMind",
-        "job_url": null
-      },
-      {
-        "title": "Research Scientist, DeepMind",
-        "location": "New York, NY, USA",
-        "apply_link": "https://careers.google.com/jobs/results/143269394447770310-research-scientist-deepmind",
         "company": "DeepMind",
         "job_url": null
       },
@@ -1104,6 +1090,6 @@
       }
     ]
   },
-  "last_updated": "2026-12-16T13:00:20.478932",
-  "total_jobs": 156
+  "last_updated": "2026-12-17T13:00:20.226272",
+  "total_jobs": 154
 }
