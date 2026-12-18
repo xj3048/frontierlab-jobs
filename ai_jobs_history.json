@@ -321,16 +321,16 @@
     ],
     "DeepMind": [
       {
-        "title": "Senior Research Scientist, Embodied Generalist Agent, Gaming, DeepMind",
-        "location": "Tokyo, Japan",
-        "apply_link": "https://careers.google.com/jobs/results/90400477337789126-senior-research-scientist-embodied-generalist-agent-gaming-deepmind",
+        "title": "Research Engineer, Polaris, DeepMind",
+        "location": "Mountain View, CA, USA",
+        "apply_link": "https://careers.google.com/jobs/results/93417524359504582-research-engineer-polaris-deepmind",
         "company": "DeepMind",
         "job_url": null
       },
       {
-        "title": "Research Engineer, Polaris, DeepMind",
-        "location": "Mountain View, CA, USA",
-        "apply_link": "https://careers.google.com/jobs/results/93417524359504582-research-engineer-polaris-deepmind",
+        "title": "Senior Research Scientist, Embodied Generalist Agent, Gaming, DeepMind",
+        "location": "Tokyo, Japan",
+        "apply_link": "https://careers.google.com/jobs/results/90400477337789126-senior-research-scientist-embodied-generalist-agent-gaming-deepmind",
         "company": "DeepMind",
         "job_url": null
       },
@@ -345,13 +345,6 @@
         "title": "Research Scientist, Autonomous Agents, DeepMind",
         "location": "London, UK",
         "apply_link": "https://careers.google.com/jobs/results/85623069250331334-research-scientist-autonomous-agents-deepmind",
-        "company": "DeepMind",
-        "job_url": null
-      },
-      {
-        "title": "Research Scientist, Robotics, DeepMind",
-        "location": "Cambridge, MA, USA",
-        "apply_link": "https://careers.google.com/jobs/results/91166074854089414-research-scientist-robotics-deepmind",
         "company": "DeepMind",
         "job_url": null
       },
@@ -781,13 +774,6 @@
         "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/65ee79a4-1657-4c10-a0f0-d8c3d5be3ede"
       },
       {
-        "title": "Recruiting Coordinator",
-        "location": "San Francisco",
-        "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/e20f69ca-fb50-4dff-9e7a-33344d110822",
-        "company": "Thinking Machines",
-        "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/e20f69ca-fb50-4dff-9e7a-33344d110822"
-      },
-      {
         "title": "Reliability Engineer, Supercomputing",
         "location": "San Francisco",
         "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/8023baca-61b5-4f7d-b145-b96881754366",
@@ -1080,16 +1066,9 @@
         "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/5ddc26f7-f4f3-40c0-aa66-f0f04d51a218",
         "company": "Thinking Machines",
         "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/5ddc26f7-f4f3-40c0-aa66-f0f04d51a218"
-      },
-      {
-        "title": "Technical Program Manager, Supercomputing",
-        "location": "San Francisco",
-        "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/8db05c24-7751-4923-a6d7-05bbfcebf069",
-        "company": "Thinking Machines",
-        "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/8db05c24-7751-4923-a6d7-05bbfcebf069"
       }
     ]
   },
-  "last_updated": "2026-12-17T13:00:20.226272",
-  "total_jobs": 154
+  "last_updated": "2026-12-18T13:00:23.959065",
+  "total_jobs": 151
 }
