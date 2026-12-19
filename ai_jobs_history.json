@@ -214,6 +214,13 @@
         "job_url": "https://jobs.ashbyhq.com/openai/9d4d2727-27f3-4a63-857c-a96466130645"
       },
       {
+        "title": "Machine Learning Engineer, Growth",
+        "location": "San Francisco",
+        "apply_link": "https://jobs.ashbyhq.com/openai/70042d81-4db6-4c5c-bdb2-76c133ee2917",
+        "company": "OpenAI",
+        "job_url": "https://jobs.ashbyhq.com/openai/70042d81-4db6-4c5c-bdb2-76c133ee2917"
+      },
+      {
         "title": "Machine Learning Engineer, Implicit Signals",
         "location": "San Francisco",
         "apply_link": "https://jobs.ashbyhq.com/openai/a01fc9ed-de08-4326-9206-4ee3f08000dc",
@@ -433,16 +440,16 @@
         "job_url": null
       },
       {
-        "title": "Research Engineer, DeepMind",
-        "location": "London, UK",
-        "apply_link": "https://careers.google.com/jobs/results/90573843692692166-research-engineer-deepmind",
+        "title": "Staff Research Engineer, Applied AI, DeepMind",
+        "location": "Mountain View, CA, USA",
+        "apply_link": "https://careers.google.com/jobs/results/80207760003605190-staff-research-engineer-applied-ai-deepmind",
         "company": "DeepMind",
         "job_url": null
       },
       {
-        "title": "Staff Research Engineer, Applied AI, DeepMind",
-        "location": "Mountain View, CA, USA",
-        "apply_link": "https://careers.google.com/jobs/results/80207760003605190-staff-research-engineer-applied-ai-deepmind",
+        "title": "Research Engineer, DeepMind",
+        "location": "London, UK",
+        "apply_link": "https://careers.google.com/jobs/results/90573843692692166-research-engineer-deepmind",
         "company": "DeepMind",
         "job_url": null
       },
@@ -482,9 +489,9 @@
         "job_url": null
       },
       {
-        "title": "Research Scientist, Multilingual, Multicultural and Multimodal LLM, DeepMind",
+        "title": "Research Scientist, Frontier Speech and Multimodal Conversational AI, Multilingual and Multicultural, DeepMind",
         "location": "Tokyo, Japan",
-        "apply_link": "https://careers.google.com/jobs/results/77707715106742982-research-scientist-multilingual-multicultural-and-multimodal-llm-deepmind",
+        "apply_link": "https://careers.google.com/jobs/results/77707715106742982-research-scientist-frontier-speech-and-multimodal-conversational-ai-multilingual-and-multicultural-deepmind",
         "company": "DeepMind",
         "job_url": null
       },
@@ -879,13 +886,6 @@
         "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/27ec4240-9f70-4ebe-abc0-a7336358a9a4"
       },
       {
-        "title": "Research Product Manager",
-        "location": "San Francisco",
-        "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/1b503b26-dd56-4496-8f74-2c8abb3b7e4b",
-        "company": "Thinking Machines",
-        "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/1b503b26-dd56-4496-8f74-2c8abb3b7e4b"
-      },
-      {
         "title": "Research, RL Scaling",
         "location": "San Francisco",
         "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/0871bc29-7ca0-4906-a674-7b32527617ab",
@@ -1069,6 +1069,6 @@
       }
     ]
   },
-  "last_updated": "2026-12-18T13:00:23.959065",
+  "last_updated": "2026-12-19T13:00:10.613677",
   "total_jobs": 151
 }
