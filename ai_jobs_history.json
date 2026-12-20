@@ -398,16 +398,16 @@
         "job_url": null
       },
       {
-        "title": "Research Scientist, SAMBA, DeepMind",
-        "location": "New York, NY, USA | Mountain View, CA, USA",
-        "apply_link": "https://careers.google.com/jobs/results/137845506809176774-research-scientist-samba-deepmind",
+        "title": "Research Engineer, Benchmarking, Robotics, DeepMind",
+        "location": "Mountain View, CA, USA",
+        "apply_link": "https://careers.google.com/jobs/results/79472586961887942-research-engineer-benchmarking-robotics-deepmind",
         "company": "DeepMind",
         "job_url": null
       },
       {
-        "title": "Research Engineer, Benchmarking, Robotics, DeepMind",
-        "location": "Mountain View, CA, USA",
-        "apply_link": "https://careers.google.com/jobs/results/79472586961887942-research-engineer-benchmarking-robotics-deepmind",
+        "title": "Research Scientist, SAMBA, DeepMind",
+        "location": "New York, NY, USA | Mountain View, CA, USA",
+        "apply_link": "https://careers.google.com/jobs/results/137845506809176774-research-scientist-samba-deepmind",
         "company": "DeepMind",
         "job_url": null
       },
@@ -851,13 +851,6 @@
         "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/885f32cc-5b1c-465c-af5a-e88634065bc6"
       },
       {
-        "title": "Research Lead, Tinker, Fine-tuning Science",
-        "location": "San Francisco",
-        "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/4e3a366f-eb0f-4ea9-8cf9-9c2f911f279c",
-        "company": "Thinking Machines",
-        "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/4e3a366f-eb0f-4ea9-8cf9-9c2f911f279c"
-      },
-      {
         "title": "Research, Mid Training",
         "location": "San Francisco",
         "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/f9c03f58-c968-492c-b40c-fbc46a38ce05",
@@ -1069,6 +1062,6 @@
       }
     ]
   },
-  "last_updated": "2026-12-19T13:00:10.613677",
-  "total_jobs": 151
+  "last_updated": "2026-12-20T13:00:18.621680",
+  "total_jobs": 150
 }
