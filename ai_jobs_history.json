@@ -433,16 +433,16 @@
         "job_url": null
       },
       {
-        "title": "Research Engineer, Gen Media, DeepMind",
+        "title": "Senior Research Scientist, Generative AI, DeepMind",
         "location": "Mountain View, CA, USA",
-        "apply_link": "https://careers.google.com/jobs/results/114469614724752070-research-engineer-gen-media-deepmind",
+        "apply_link": "https://careers.google.com/jobs/results/116957565799015110-senior-research-scientist-generative-ai-deepmind",
         "company": "DeepMind",
         "job_url": null
       },
       {
-        "title": "Staff Research Engineer, Applied AI, DeepMind",
+        "title": "Research Engineer, Gen Media, DeepMind",
         "location": "Mountain View, CA, USA",
-        "apply_link": "https://careers.google.com/jobs/results/80207760003605190-staff-research-engineer-applied-ai-deepmind",
+        "apply_link": "https://careers.google.com/jobs/results/114469614724752070-research-engineer-gen-media-deepmind",
         "company": "DeepMind",
         "job_url": null
       },
@@ -1062,6 +1062,6 @@
       }
     ]
   },
-  "last_updated": "2026-12-20T13:00:18.621680",
+  "last_updated": "2026-12-21T13:00:11.854683",
   "total_jobs": 150
 }
