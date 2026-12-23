@@ -419,16 +419,16 @@
         "job_url": null
       },
       {
-        "title": "Senior Research Scientist, Generative AI, DeepMind",
+        "title": "Research Engineer, Gen Media, DeepMind",
         "location": "Mountain View, CA, USA",
-        "apply_link": "https://careers.google.com/jobs/results/116957565799015110-senior-research-scientist-generative-ai-deepmind",
+        "apply_link": "https://careers.google.com/jobs/results/114469614724752070-research-engineer-gen-media-deepmind",
         "company": "DeepMind",
         "job_url": null
       },
       {
-        "title": "Research Engineer, Gen Media, DeepMind",
+        "title": "Senior Research Scientist, Generative AI, DeepMind",
         "location": "Mountain View, CA, USA",
-        "apply_link": "https://careers.google.com/jobs/results/114469614724752070-research-engineer-gen-media-deepmind",
+        "apply_link": "https://careers.google.com/jobs/results/116957565799015110-senior-research-scientist-generative-ai-deepmind",
         "company": "DeepMind",
         "job_url": null
       },
@@ -689,6 +689,13 @@
       }
     ],
     "Thinking Machines": [
+      {
+        "title": "Corporate Counsel",
+        "location": "San Francisco",
+        "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/684a5cea-9cad-41ba-a46a-90270fe45009",
+        "company": "Thinking Machines",
+        "job_url": "https://jobs.ashbyhq.com/ThinkingMachines/684a5cea-9cad-41ba-a46a-90270fe45009"
+      },
       {
         "title": "Data Partnerships",
         "location": "San Francisco",
@@ -1062,6 +1069,6 @@
       }
     ]
   },
-  "last_updated": "2026-12-22T13:00:26.755112",
-  "total_jobs": 150
+  "last_updated": "2026-12-23T13:00:19.111824",
+  "total_jobs": 151
 }
