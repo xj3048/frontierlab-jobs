@@ -356,13 +356,6 @@
         "job_url": null
       },
       {
-        "title": "Research Scientist, Robotics RL, DeepMind",
-        "location": "London, UK",
-        "apply_link": "https://careers.google.com/jobs/results/90064879599133382-research-scientist-robotics-rl-deepmind",
-        "company": "DeepMind",
-        "job_url": null
-      },
-      {
         "title": "Senior Staff Research Scientist, GenAI, MultiModal, DeepMind",
         "location": "Mountain View, CA, USA",
         "apply_link": "https://careers.google.com/jobs/results/135707687911334598-senior-staff-research-scientist-genai-multimodal-deepmind",
@@ -464,6 +457,13 @@
         "title": "Research Scientist, AI Alignment, DeepMind",
         "location": "London, UK",
         "apply_link": "https://careers.google.com/jobs/results/77598313699779270-research-scientist-ai-alignment-deepmind",
+        "company": "DeepMind",
+        "job_url": null
+      },
+      {
+        "title": "Research Engineer III, Representation Learning, DeepMind",
+        "location": "Mountain View, CA, USA",
+        "apply_link": "https://careers.google.com/jobs/results/92087368692966086-research-engineer-iii-representation-learning-deepmind",
         "company": "DeepMind",
         "job_url": null
       },
@@ -1069,6 +1069,6 @@
       }
     ]
   },
-  "last_updated": "2026-12-23T13:00:19.111824",
+  "last_updated": "2026-12-24T13:00:15.029220",
   "total_jobs": 151
 }
