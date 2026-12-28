@@ -384,13 +384,6 @@
         "job_url": null
       },
       {
-        "title": "Research Scientist, SAMBA, DeepMind",
-        "location": "New York, NY, USA | Mountain View, CA, USA",
-        "apply_link": "https://careers.google.com/jobs/results/137845506809176774-research-scientist-samba-deepmind",
-        "company": "DeepMind",
-        "job_url": null
-      },
-      {
         "title": "Research Scientist, DeepMind (Fixed-Term Contract)",
         "location": "London, UK | New York, NY, USA",
         "apply_link": "https://careers.google.com/jobs/results/111216796547064518-research-scientist-deepmind-fixed-term-contract",
@@ -408,13 +401,6 @@
         "title": "Research Scientist, Recursive Self Improvement and Post Training, DeepMind",
         "location": "Singapore",
         "apply_link": "https://careers.google.com/jobs/results/135557734496903878-research-scientist-recursive-self-improvement-and-post-training-deepmind",
-        "company": "DeepMind",
-        "job_url": null
-      },
-      {
-        "title": "Research Engineer, Gen Media, DeepMind",
-        "location": "Mountain View, CA, USA",
-        "apply_link": "https://careers.google.com/jobs/results/114469614724752070-research-engineer-gen-media-deepmind",
         "company": "DeepMind",
         "job_url": null
       },
@@ -1069,6 +1055,6 @@
       }
     ]
   },
-  "last_updated": "2026-12-27T13:00:26.936178",
-  "total_jobs": 151
+  "last_updated": "2026-12-28T13:00:20.221988",
+  "total_jobs": 149
 }
