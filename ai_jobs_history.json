@@ -447,13 +447,6 @@
         "job_url": null
       },
       {
-        "title": "Research Engineer III, Representation Learning, DeepMind",
-        "location": "Mountain View, CA, USA",
-        "apply_link": "https://careers.google.com/jobs/results/92087368692966086-research-engineer-iii-representation-learning-deepmind",
-        "company": "DeepMind",
-        "job_url": null
-      },
-      {
         "title": "Member of Technical Staff, AI Studio, DeepMind",
         "location": "New York, NY, USA | France",
         "apply_link": "https://careers.google.com/jobs/results/76410318229512902-member-of-technical-staff-ai-studio-deepmind",
@@ -1055,6 +1048,6 @@
       }
     ]
   },
-  "last_updated": "2026-12-30T13:00:15.070050",
-  "total_jobs": 149
+  "last_updated": "2026-12-31T13:00:14.801504",
+  "total_jobs": 148
 }
